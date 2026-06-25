@@ -8,18 +8,19 @@ Tools like [Stats](https://github.com/exelban/stats) monitor the Mac they run on
 
 ```
 ┌────────────────────────── Mac menu bar ──────────────────────────┐
-│  🟢 74.8% 64° 98%                                                 │
-│  ──────────────────────                                           │
-│  AI-Server Monitor (bold)                                         │
-│  NVIDIA GeForce RTX 4090                                          │
-│    VRAM 36778/49140 MB (74.8%)                                    │
-│    util 98%  temp 64°C  power 398W                                │
-│  RAM 8/123 GB (free 115 GB)                                       │
-│  CPU    temp 62°C                                                 │
-│  System disk  temp 36°C  used 2%                                  │
-│  Data disk    temp 33°C  used 3%                                  │
+│  🟢 74.8% 64° 98%                                                │
+│  ──────────────────────                                          │
+│  AI-Server Monitor (bold)                                        │
+│  NVIDIA GeForce RTX 4090                                         │
+│    VRAM 36778/49140 MB (74.8%)                                   │
+│    util 98%  temp 64°C  power 398W                               │
+│  RAM 8/123 GB (free 115 GB)                                      │
+│  CPU    temp 62°C                                                │
+│  System disk  temp 36°C  used 2%                                 │
+│  Data disk    temp 33°C  used 3%                                 │
 └──────────────────────────────────────────────────────────────────┘
 ```
+<img width="598" height="974" alt="image" src="https://github.com/user-attachments/assets/3a2df877-2c08-4cc8-8026-162d728ae9aa" />
 
 ## Features
 
