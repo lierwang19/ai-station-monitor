@@ -20,6 +20,8 @@
 │  数据盘  温度 33°C  已用 3%                                      │
 └────────────────────────────────────────────────────────────────┘
 ```
+<img width="598" height="974" alt="image" src="https://github.com/user-attachments/assets/b8bbc667-0c1b-406b-87b5-edeb4e02dda2" />
+
 
 ## 功能
 
