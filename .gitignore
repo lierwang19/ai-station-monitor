@@ -1,0 +1,20 @@
+# 密钥与本机配置(永不提交)
+*.env
+*.env.*
+!*.env.example
+*.key
+*.pem
+*.token
+*.secret
+*.bak
+*.local
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 系统/编辑器
+.DS_Store
+*.swp
+*~
+*.log

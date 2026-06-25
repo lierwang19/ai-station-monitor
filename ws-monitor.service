@@ -1,0 +1,19 @@
+[Unit]
+Description=工作站监控服务 (ws-monitor: GPU/内存/温度 + Telegram 告警)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+# 用普通用户运行即可(温度/GPU 均无需 root)。部署时按实际用户填写。
+User=youruser
+EnvironmentFile=/etc/ws-monitor/monitor.env
+ExecStart=/usr/bin/python3 /opt/ws-monitor/ws_monitor.py
+Restart=on-failure
+RestartSec=5
+# 轻度加固
+NoNewPrivileges=true
+ProtectSystem=full
+
+[Install]
+WantedBy=multi-user.target
